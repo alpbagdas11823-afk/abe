@@ -1,0 +1,10 @@
+{
+	"ip": "YOUR_SERVER_IP",
+	"port": "YOUR_SERVER_PORT",
+	"version": "YOUR_SERVER_VERSION",
+	"username": "NoNameBot",
+	"autonightskip": false,
+	"pi": 3.14159,
+	"moveinterval": 2,
+	"maxrandom": 5
+}
